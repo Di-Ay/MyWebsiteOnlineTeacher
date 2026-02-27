@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн репетитор английского языка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(-45deg, #5f2c82, #49a09d, #6a11cb, #2575fc);
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            color: #ffffff;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            padding: 100px 20px;
+            text-align: center;
+            animation: fadeInDown 1.2s ease;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: #ffffff;
+            color: #6a11cb;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        section {
+            padding: 80px 20px;
+            background: #ffffff;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.2rem;
+            color: #6a11cb;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: 0.4s ease;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        .about {
+            text-align: center;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .form-section {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: #fff;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        button {
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            background: #ffffff;
+            color: #6a11cb;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: #1e1e2f;
+            color: #ccc;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media(max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1> Английский легко и с удовольствием ✨</h1>
+    <p>Индивидуальные онлайн-занятия для детей и взрослых. Помогу вам заговорить уверенно и свободно.</p>
+    <a href="#form" class="btn">Записаться на урок</a>
+</header>
+
+<section>
+    <div class="container">
+        <h2>Почему выбирают меня</h2>
+        <div class="cards">
+            <div class="card"> 
+                <h3>Индивидуальный подход</h3>
+                <p>Программа обучения под ваши цели и уровень.</p>
+            </div>
+            <div class="card">
+                <h3>Современные методики</h3>
+                <p>Интерактив, разговорная практика и живой английский.</p>
+            </div>
+            <div class="card">
+                <h3>Быстрый результат</h3>
+                <p>Прогресс заметен уже через 4 недели занятий.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Обо мне</h2>
+        <p class="about">
+            Привет! Меня зовут Наталья. Я преподаватель английского языка с опытом более 10 лет.
+            Помогаю ученикам преодолеть языковой барьер и начать говорить свободно.
+            Мои уроки проходят в дружелюбной атмосфере и приносят реальный результат.
+        </p>
+    </div>
+</section>
+
+<section id="form" class="form-section">
+    <div class="container">
+        <h2 style="color:white;">Записаться на занятие</h2>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Ваш email" required>
+            <textarea placeholder="Ваши цели или пожелания"></textarea>
+            <button type="submit">Отправить заявку</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Онлайн репетитор английского языка</p>
+</footer>
+
+<script>
+    const cards = document.querySelectorAll('.card');
+
+    function showOnScroll() {
+        const triggerBottom = window.innerHeight * 0.85;
+        cards.forEach(card => {
+            const boxTop = card.getBoundingClientRect().top;
+            if (boxTop < triggerBottom) {
+                card.classList.add('visible');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', showOnScroll);
+    showOnScroll();
+
+    function submitForm(e) {
+        e.preventDefault();
+        alert('Спасибо! Ваша заявка отправлена. Я свяжусь с вами в ближайшее время ✨');
+        e.target.reset();
+    }
+</script>
+
+</body>
+</html>
